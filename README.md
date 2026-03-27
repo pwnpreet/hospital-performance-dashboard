@@ -18,3 +18,7 @@ This project presents an interactive Power Bi dashboard analyzing hospital perfo
 - Highlighted top-performance hospitals.
 
 # Dashboard
+<img width="600" height="500" alt="dashborad1" src="https://github.com/user-attachments/assets/987d0a89-bb85-48ee-8a3e-2bf470cf12a3" />
+
+<img width="600" height="500" alt="dashboard2" src="https://github.com/user-attachments/assets/ce90db42-0d3d-41de-b3fe-10e3e11ae9fb" />
+
